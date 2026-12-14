@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI",
+  "description": "Nền tảng AI Marketing thông minh giúp biến ý tưởng thành nội dung chuyển đổi cao trong vài giây.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
